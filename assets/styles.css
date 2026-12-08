@@ -2253,10 +2253,6 @@ code {
 }
 
 @media (min-width: 64rem) {
-  .site-cards {
-    grid-template-columns: repeat(5, minmax(0, 1fr));
-  }
-
   .site-row {
     gap: 3.5rem;
     padding: 2.75rem 0;
